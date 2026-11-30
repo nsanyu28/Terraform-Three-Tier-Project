@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is auto-loaded by Terraform.
+aws_region       = "us-east-1"
+aws_profile      = null            # or "my-iam-user-profile"
+project_name     = "three-tier"
+ssh_allowed_cidr = ""              # e.g. "203.0.113.10/32" (your IP). Empty = no SSH.
+key_name         = null            # e.g. "my-keypair" if you want SSH
+certificate_arn  = ""              # ACM cert ARN to enable HTTPS + redirect
